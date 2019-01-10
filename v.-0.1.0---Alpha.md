@@ -3,11 +3,12 @@ This is the first public release. Most of the features in the original library h
 # Features
 
 * Implementation of Model (except the 'in' operator)
-* Implementation of Policies (Limited implementation of ABAC)
+* Implementation of Policies (Limited implementation of ABAC; no implementation of watchers)
 * Implementation of Enforcer
 * Implementation of File Storage (partial but workable)
 * Implementation of Tests (the majority of the tests from the original Go implementation have been imported---and pass 👍)
 * Main Demo
+
 
 
 
