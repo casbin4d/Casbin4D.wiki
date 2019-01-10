@@ -6,7 +6,8 @@ This is the first public release. Most of the features in the original library h
 * Implementation of Policies (Limited implementation of ABAC)
 * Implementation of Enforcer
 * Implementation of File Storage (partial but workable)
-
+* Implementation of Tests (the majority of the tests from the original Go implementation have been imported---and pas 👍)
+* Main Demo
 
 
 
