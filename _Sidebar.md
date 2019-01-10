@@ -1,4 +1,5 @@
 # [Casbin4D Wiki](https://github.com/casbin4d/Casbin4D/wiki)
+![](https://github.com/casbin4d/Casbin4D/raw/master/Images/casbin4D-logo.png)
 # Basics
 [Getting Started](Getting-Started)
 # [Release Notes](Release-Notes)
