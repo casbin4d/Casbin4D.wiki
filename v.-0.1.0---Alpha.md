@@ -1,0 +1,12 @@
+This is the first public release. Most of the features in the original library have been implemented and most of the tests have been ported.
+
+# Features
+
+* Implementation of Model (except the 'in' operator)
+* Implementation of Policies (Limited implementation of ABAC)
+* Implementation of Enforcer
+* Implementation of File Storage (partial but workable)
+
+
+
+
