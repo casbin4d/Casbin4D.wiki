@@ -1,3 +1,5 @@
+![CAsbin-4D logo](https://github.com/casbin4d/Casbin4D/blob/master/Images/casbin4D-logo.png)
+
 Casbin4D is a cross platform Delphi implementation of [Casbin](https://casbin.org) authorization library
 
 This documents provide information about the library to assist users and developers to further enhance its functionality.
