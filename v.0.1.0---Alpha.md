@@ -2,6 +2,8 @@ This is the first public release. Most of the features in the original library h
 
 # Features
 
+* Management API (Partially)
+* RBAC API (Partially)
 * Implementation of Model (except the 'in' operator)
 * Implementation of Policies (Limited implementation of ABAC; no implementation of watchers)
 * Implementation of Enforcer (no implementation of cached enforcer)
