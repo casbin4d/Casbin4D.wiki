@@ -2,5 +2,9 @@
 ![](https://github.com/casbin4d/Casbin4D/raw/master/Images/casbin4D-logo.png)
 # Basics
 [Getting Started](Getting-Started)
+# For Users
+[Using Casbin4D](For-Users)
+# For Developers
+[Technical Documents](Technical-Documents)
 # [Release Notes](Release-Notes)
 [v.0.1.0 - Alpha](v.-0.1.0---Alpha)
