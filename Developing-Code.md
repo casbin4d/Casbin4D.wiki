@@ -11,7 +11,7 @@ You may wish to familiarise yourself with the [Technical Documents](http://casbi
 
 3. Work in this new branch
 
-Please make sure you add useful commit messages that follow simple guidelines as shown in this  
+Please make sure you add useful commit messages that follow simple guidelines as shown in this [page](Git-Commit-Writing-Guide)  
 
 4. Please try to add Tests
 5. Merge back to `develop`
