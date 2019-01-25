@@ -3,7 +3,7 @@ Git commit messages follow the general guidelines widely available (atomic commi
 In addition, commits should use the following semantics:
 
 | Commit | Equivalent Git Commit Element | Commit Message Example |
-|:--------:|:-------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------:|:-----------------------------:|
+|:---:|:----------------:|:-----------------------------:|
 | + | Add | + methods to calculate ratios |
 | - | Remove | - redundant calls to API |
 | * | Update | * project files |
