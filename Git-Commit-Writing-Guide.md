@@ -7,4 +7,5 @@ In addition, commits should use the following semantics:
 | + | Add | + methods to calculate ratios |
 | - | Remove | - redundant calls to API |
 | * | Update | * project files |
+| \\*/ | Clean Code | \\*/ policy manager files |
 | Dolphins | Used to describe that the commit has some necessary changes but nothing relevant  (eg. a blank line was added, the newly saved file has rearranged elements in the settings file, etc.)  Use this when the modified files in the commit have just "indescribable" changes |  |
