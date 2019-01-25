@@ -5,6 +5,10 @@
 # For Users
 [Using Casbin4D](For-Users)
 # For Developers
+[Developing Code](Developing-Code)
+
+[Git Commit Writing Guide](Git-Commit-Writing-Guide)
+
 [Technical Documents](Technical-Documents)
 # [Release Notes](Release-Notes)
 [v.0.1.0 - Alpha](v.0.1.0---Alpha)
