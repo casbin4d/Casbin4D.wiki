@@ -8,4 +8,4 @@ This documents provide information about the library to assist users and develop
 
 The current stable version is 0.2.0-Alpha
 
-For full release notes, please see [here](v.-0.2.0-Alpha)
+For full release notes, please see [here](v.0.2.0-Alpha)
