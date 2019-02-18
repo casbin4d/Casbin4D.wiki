@@ -15,7 +15,9 @@ where:
 * _result_: the function should return a true/false value to indicate whether the "new functionality" is resolved successfully or not
 
 # Registering the function
-Once the function is created, you have to register it in the internal dictionary in [Casbin.Functions.pas](https://github.com/casbin4d/Casbin4D/blob/master/SourceCode/Common/Functions/Casbin.Functions.pas) and in particularly in [loadCustomFunctions](https://github.com/casbin4d/Casbin4D/blob/c57123a3191ca8641857c8755e85c904222a89ac/SourceCode/Common/Functions/Casbin.Functions.pas#L163) as follows:
+Once the function is created, you need to let Casbin4D know the file exists and, consequently, to load it. Uncomment (or add) and include directive `{$I}` in this [location](https://github.com/casbin4d/Casbin4D/blob/c57123a3191ca8641857c8755e85c904222a89ac/SourceCode/Common/Functions/Casbin.Functions.pas#L161) in [Casbin.Functions.pas](https://github.com/casbin4d/Casbin4D/blob/master/SourceCode/Common/Functions/Casbin.Functions.pas)
+
+Then, you have to register it in the internal dictionary in and in particularly in [loadCustomFunctions](https://github.com/casbin4d/Casbin4D/blob/c57123a3191ca8641857c8755e85c904222a89ac/SourceCode/Common/Functions/Casbin.Functions.pas#L163) as follows:
 ```
   procedure TFunctions.loadCustomFunctions;
   begin
@@ -29,6 +31,3 @@ Make sure you write tests for your new function. If you want to share it with ot
 
 # Use the function
 Now you can use the function in a model file by referring to it using the FuncName from `loadCustomFunctions`
-
-
- 
