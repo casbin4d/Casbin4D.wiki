@@ -6,6 +6,6 @@ This documents provide information about the library to assist users and develop
 
 ## Status
 
-The current stable version is 0.2.0-Alpha
+The current stable version is 1.0.0
 
-For full release notes, please see [here](v.0.2.0-Alpha)
+For full release notes, please see [here](v.1.0.0)
