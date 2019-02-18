@@ -11,6 +11,8 @@
 
 [Technical Documents](Technical-Documents)
 # [Release Notes](Release-Notes)
+[v.1.0.0](v.1.0.0)
+
 [v.0.2.0 - Alpha](v.0.2.0-Alpha)
 
 [v.0.1.0 - Alpha](v.0.1.0-Alpha)
