@@ -10,9 +10,9 @@ The file should define a function with the following signature:
 `function newFunc (const aArgs: array of string): Boolean;`
 
 where:
-* newFunc: the name of the function
-* aArgs: the arguments that need to be passed. They are defined as dynamic array
-* result: the function should return a true/false value to indicate whether the "new functionality" is resolved successfully or not
+* _newFunc_: the name of the function
+* _aArgs_: the arguments that need to be passed. They are defined as dynamic array
+* _result_: the function should return a true/false value to indicate whether the "new functionality" is resolved successfully or not
 
 # Registering the function
 Once the function is created, you have to register it in the internal dictionary in [Casbin.Functions.pas](https://github.com/casbin4d/Casbin4D/blob/master/SourceCode/Common/Functions/Casbin.Functions.pas) and in particularly in [loadCustomFunctions](https://github.com/casbin4d/Casbin4D/blob/c57123a3191ca8641857c8755e85c904222a89ac/SourceCode/Common/Functions/Casbin.Functions.pas#L163) as follows:
