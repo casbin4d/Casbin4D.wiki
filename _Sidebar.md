@@ -6,6 +6,8 @@
 [Using Casbin4D](For-Users)
 
 [ABAC Model](ABAC-Model)
+
+[Writing Custom Functions](Custom-Functions)
 # For Developers
 [Developing Code](Developing-Code)
 
