@@ -14,6 +14,9 @@
 [Git Commit Writing Guide](Git-Commit-Writing-Guide)
 
 [Technical Documents](Technical-Documents)
+
+[Parser](Parser)
+
 # [Release Notes](Release-Notes)
 [v.1.0.0 - Beta](v.1.0.0)
 
